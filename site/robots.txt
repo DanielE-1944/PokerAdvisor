@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pokeadvisorai.com/sitemap.xml
+Sitemap: https://pokeradvisorai.com/sitemap.xml

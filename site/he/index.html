@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+/* device detection: runs before the page is drawn, so the right button is first from the start */
+(function () {
+  var ua = navigator.userAgent;
+  var apple = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  document.documentElement.setAttribute('data-device', /Android/i.test(ua) ? 'android' : apple ? 'apple' : 'other');
+})();
+</script>
 <title>PokerAdvisor – מנתח ידיים לטקסס הולדם לאנדרואיד (APK חינם)</title>
 <meta name="description" content="מנתח ידיים חינמי לטקסס הולדם לאנדרואיד: בוחרים קלפים ומקבלים סיכוי לניצחון, Pot Odds והמהלך הבא הכי טוב. עברית ואנגלית, בלי אינטרנט ובלי פרסומות.">
 <link rel="canonical" href="https://pokeradvisorai.com/he/">
@@ -19,7 +27,7 @@
 <meta property="og:locale" content="he_IL">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PokerAdvisor", "operatingSystem": "Android 7.0+", "applicationCategory": "GameApplication", "softwareVersion": "1.0", "fileSize": "5.3 MB", "downloadUrl": "https://github.com/DanielE-1944/PokerAdvisor/releases/download/v1.0/PokerAdvisor-1.0.apk", "url": "https://pokeradvisorai.com/he/", "inLanguage": ["en", "he"], "description": "מנתח ידיים חינמי לטקסס הולדם לאנדרואיד: בוחרים קלפים ומקבלים סיכוי לניצחון, Pot Odds והמהלך הבא הכי טוב. עברית ואנגלית, בלי אינטרנט ובלי פרסומות.", "image": "https://pokeradvisorai.com/img/screenshot.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "האם PokerAdvisor חינמית?", "acceptedAnswer": {"@type": "Answer", "text": "כן. היא חינמית לגמרי, בלי פרסומות, בלי רכישות בתוך האפליקציה ובלי הרשמה."}}, {"@type": "Question", "name": "האם בטוח להתקין APK מחוץ ל־Google Play?", "acceptedAnswer": {"@type": "Answer", "text": "קובץ ה־APK מפורסם בדף ה־Releases הרשמי של האפליקציה ב־GitHub וחתום על ידי המפתח. אפשר לוודא שהקובץ מקורי בעזרת חתימת ה־SHA-256 שלמעלה."}}, {"@type": "Question", "name": "אפשר להשתמש בה בזמן משחק פוקר אונליין בכסף אמיתי?", "acceptedAnswer": {"@type": "Answer", "text": "לא. PokerAdvisor מיועדת ללימוד ולניתוח ידיים. אתרי פוקר אוסרים עזרה בזמן אמת (RTA) בזמן משחק, ושימוש כזה עלול לגרום לסגירת החשבון."}}, {"@type": "Question", "name": "כמה התוצאות מדויקות?", "acceptedAnswer": {"@type": "Answer", "text": "כל ניתוח מדמה 200,000 ידיים, ולכן הסיכוי לניצחון מדויק בערך ל־±0.2%. ההמלצה מניחה שהיריבים משחקים בטווח שבחרת ושהיד מגיעה עד הסוף."}}, {"@type": "Question", "name": "על אילו טלפונים היא עובדת?", "acceptedAnswer": {"@type": "Answer", "text": "על כל טלפון אנדרואיד עם אנדרואיד 7.0 ומעלה. עדיין אין גרסה לאייפון."}}, {"@type": "Question", "name": "איך מעדכנים לגרסה חדשה?", "acceptedAnswer": {"@type": "Answer", "text": "מורידים את ה־APK החדש מהדף הזה ומתקינים אותו מעל הישן. ההגדרות נשמרות."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "האם PokerAdvisor חינמית?", "acceptedAnswer": {"@type": "Answer", "text": "כן. היא חינמית לגמרי, בלי פרסומות, בלי רכישות בתוך האפליקציה ובלי הרשמה."}}, {"@type": "Question", "name": "האם בטוח להתקין APK מחוץ ל־Google Play?", "acceptedAnswer": {"@type": "Answer", "text": "קובץ ה־APK מפורסם בדף ה־Releases הרשמי של האפליקציה ב־GitHub וחתום על ידי המפתח. אפשר לוודא שהקובץ מקורי בעזרת חתימת ה־SHA-256 שלמעלה."}}, {"@type": "Question", "name": "אפשר להשתמש בה בזמן משחק פוקר אונליין בכסף אמיתי?", "acceptedAnswer": {"@type": "Answer", "text": "לא. PokerAdvisor מיועדת ללימוד ולניתוח ידיים. אתרי פוקר אוסרים עזרה בזמן אמת (RTA) בזמן משחק, ושימוש כזה עלול לגרום לסגירת החשבון."}}, {"@type": "Question", "name": "כמה התוצאות מדויקות?", "acceptedAnswer": {"@type": "Answer", "text": "כל ניתוח מדמה 200,000 ידיים, ולכן הסיכוי לניצחון מדויק בערך ל־±0.2%. ההמלצה מניחה שהיריבים משחקים בטווח שבחרת ושהיד מגיעה עד הסוף."}}, {"@type": "Question", "name": "על אילו טלפונים היא עובדת?", "acceptedAnswer": {"@type": "Answer", "text": "על כל טלפון אנדרואיד עם אנדרואיד 7.0 ומעלה. באייפון ובאייפד היא רצה בתוך הדפדפן, עם אותם חישובים."}}, {"@type": "Question", "name": "איך מעדכנים לגרסה חדשה?", "acceptedAnswer": {"@type": "Answer", "text": "מורידים את ה־APK החדש מהדף הזה ומתקינים אותו מעל הישן. ההגדרות נשמרות."}}]}</script>
 <style>
 :root{--felt:#0b5d3b;--felt2:#063a25;--text:#f3f7f4;--muted:#b9d3c4;--gold:#f2c14e;--panel:rgba(0,0,0,.22)}
 *{box-sizing:border-box}
@@ -72,7 +80,34 @@ details p{margin:8px 0 0;color:var(--muted)}
 .disclaimer{background:rgba(224,82,82,.14);border-inline-start:4px solid #e05252;border-radius:10px;padding:12px 16px;color:var(--text)}
 footer{padding:30px 0 40px;color:var(--muted);font-size:.9rem;text-align:center}
 footer a{color:var(--muted)}
-@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center}.lead{margin-inline:auto}.meta{justify-content:center}
+.get{display:grid;gap:12px;max-width:460px}
+.dev{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;border:2px solid var(--gold);background:rgba(0,0,0,.25);
+ color:var(--text);text-decoration:none;text-align:start;line-height:1.35}
+.dev:hover{background:rgba(0,0,0,.4)}
+.dev svg{width:30px;height:30px;flex:none;color:var(--gold)}
+.dev b{display:block;font-size:1.2rem}
+.dev small{display:block;font-size:.95rem}
+[data-device="android"] .dev.android,[data-device="apple"] .dev.apple{background:var(--gold);color:#1d1d1d;order:-1}
+[data-device="android"] .dev.android svg,[data-device="apple"] .dev.apple svg{color:#1d1d1d}
+.iphone{max-width:460px;padding:0;margin-top:20px;text-align:start}
+.iphone .box{background:var(--panel);border-radius:14px;padding:18px}
+.iphone h2{font-size:1.3rem;margin:0 0 6px}
+.iphone p{margin:0;color:var(--muted)}
+.iphone ol{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:16px}
+.iphone li{display:flex;gap:14px;line-height:1.45;color:var(--muted)}
+.iphone li>svg,.iphone li>img{width:32px;height:32px;flex:none;color:var(--gold);border-radius:8px}
+.iphone li b{display:block;color:var(--text)}
+.iphone .why{margin-top:20px}
+[data-device="android"] .iphone,[data-device="apple"] #install{display:none}
+dialog{width:min(380px,calc(100vw - 32px));border:0;border-radius:16px;padding:22px;background:#0b4a30;color:var(--text);box-shadow:0 14px 50px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(0,0,0,.65)}
+dialog h2{font-size:1.3rem;margin:0 0 6px}
+dialog p{margin:0 0 18px;color:var(--muted)}
+dialog a,dialog button{display:block;width:100%;min-height:48px;padding:10px;border-radius:10px;border:2px solid var(--gold);background:none;
+ color:var(--text);font:700 1.05rem/1.4 inherit;font-family:inherit;text-align:center;text-decoration:none;cursor:pointer}
+dialog a.main{background:var(--gold);color:#1d1d1d}
+dialog button{border-color:transparent}
+@media(max-width:800px){.get,.iphone{margin-inline:auto}.hero{grid-template-columns:1fr;text-align:center}.lead{margin-inline:auto}.meta{justify-content:center}
  .grid,.steps{grid-template-columns:1fr}nav a:not(.lang){display:none}.phone{width:240px}}
 </style>
 </head>
@@ -92,12 +127,39 @@ footer a{color:var(--muted)}
 <div class="hero">
   <div>
     <h1>דע את הסיכויים.<br>עשה את המהלך הנכון.</h1>
-    <p class="lead">PokerAdvisor הוא מנתח ידיים לטקסס הולדם לאנדרואיד. בוחרים את הקלפים שלך ואת הקלפים על השולחן, ומקבלים סיכוי לניצחון, Pot Odds והמלצה ברורה: לוותר, להשוות או להעלות.</p>
-    <a class="dl" href="https://github.com/DanielE-1944/PokerAdvisor/releases/download/v1.0/PokerAdvisor-1.0.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>הורדה לאנדרואיד <small>APK</small></a>
-    <ul class="meta"><li>גרסה 1.0</li><li><bdi dir="ltr">5.3 MB</bdi></li><li>אנדרואיד 7.0 ומעלה</li><li>חינם · בלי פרסומות</li></ul>
+    <p class="lead">PokerAdvisor הוא מנתח ידיים לטקסס הולדם. בוחרים את הקלפים שלך ואת הקלפים על השולחן, ומקבלים סיכוי לניצחון, Pot Odds והמלצה ברורה: לוותר, להשוות או להעלות.</p>
+    <div class="get">
+      <a class="dev android" href="https://github.com/DanielE-1944/PokerAdvisor/releases/download/v1.0/PokerAdvisor-1.0.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M4 20h16"/></svg><span><b>הורדה לסמסונג ולאנדרואיד</b><small>קובץ APK · גרסה 1.0 · <bdi dir="ltr">5.3 MB</bdi></small></span></a>
+      <a class="dev apple" href="/app/?lang=he"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M12 7v6M9 10h6"/></svg><span><b>פתיחה באייפון ובאייפד</b><small>אפליקציית דפדפן · בלי App Store</small></span></a>
+    </div>
+    <ul class="meta"><li>אנדרואיד 7.0 ומעלה</li><li>אייפון ואייפד</li><li>חינם · בלי פרסומות</li></ul>
+    <section class="iphone" id="iphone">
+      <div class="box">
+      <h2>הוספה למסך הבית באייפון</h2>
+      <p>קודם פותחים את האפליקציה בכפתור למעלה. אחר כך:</p>
+      <ol>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg><div><b>1. לוחצים על שיתוף</b>הסמל ליד שורת הכתובת או בתחתית המסך.</div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg><div><b>2. בוחרים “הוספה למסך הבית”</b>אם זה לא מופיע, גוללים למטה בתפריט.</div></li>
+        <li><img src="/app/icon-192.png" alt=""><div><b>3. פותחים מהסמל</b>PokerAdvisor נפתחת במסך מלא, כמו אפליקציה.</div></li>
+      </ol>
+      </div>
+      <div class="why"><h2>למה אין קובץ להורדה?</h2><p>קובץ APK מיועד לאנדרואיד בלבד. באייפון האפליקציה רצה בתוך הדפדפן, בלי התקנת קובץ.</p></div>
+    </section>
   </div>
   <div class="phone"><img src="/img/screenshot.png" alt="מסך האפליקציה PokerAdvisor: בחירת הקלפים שלך והקלפים על השולחן"></div>
 </div>
+
+<section id="install">
+  <h2>התקנה בסמסונג ובאנדרואיד</h2>
+  <ol class="inst"><li>בטלפון, לוחצים על <b>הורדה לסמסונג ולאנדרואיד</b>.</li><li>פותחים את הקובץ שהורד, <code dir="ltr">PokerAdvisor-1.0.apk</code>.</li><li>אם הטלפון מבקש, מאשרים <b>התקנת אפליקציות לא מוכרות</b> לדפדפן או למנהל הקבצים.</li><li>לוחצים <b>התקן</b> ואז <b>פתח</b>.</li></ol>
+  <div class="sha">
+    <h3>אימות הקובץ (לא חובה)</h3>
+    <p>חתימת SHA-256 של PokerAdvisor-1.0.apk:</p>
+    <code class="hash">49EB6D774B20F51A8FA0D76E2A01ED18F57BC138BFE1D7195F82FD64C3FB8289</code>
+    <p>ב־Windows אפשר לבדוק ב־PowerShell:</p>
+    <code class="hash">Get-FileHash PokerAdvisor-1.0.apk</code>
+  </div>
+</section>
 
 <section id="features">
   <h2>מה האפליקציה עושה</h2>
@@ -109,21 +171,9 @@ footer a{color:var(--muted)}
   <div class="steps"><div class="card"><h3>בוחרים יד</h3><p>לוחצים על שני הקלפים שלך.</p></div><div class="card"><h3>מוסיפים את השולחן</h3><p>פלופ, טרן וריבר: 0, 3, 4 או 5 קלפים.</p></div><div class="card"><h3>מקבלים המלצה</h3><p>מגדירים יריבים, קופה והימור, ולוחצים נתח.</p></div></div>
 </section>
 
-<section id="install">
-  <h2>איך מתקינים</h2>
-  <ol class="inst"><li>בטלפון, לוחצים על <b>הורדה לאנדרואיד</b>.</li><li>פותחים את הקובץ שהורד, <code dir="ltr">PokerAdvisor-1.0.apk</code>.</li><li>אם הטלפון מבקש, מאשרים <b>התקנת אפליקציות לא מוכרות</b> לדפדפן או למנהל הקבצים.</li><li>לוחצים <b>התקן</b> ואז <b>פתח</b>.</li></ol>
-  <div class="sha">
-    <h3>אימות הקובץ (לא חובה)</h3>
-    <p>חתימת SHA-256 של PokerAdvisor-1.0.apk:</p>
-    <code class="hash">49EB6D774B20F51A8FA0D76E2A01ED18F57BC138BFE1D7195F82FD64C3FB8289</code>
-    <p>ב־Windows אפשר לבדוק ב־PowerShell:</p>
-    <code class="hash">Get-FileHash PokerAdvisor-1.0.apk</code>
-  </div>
-</section>
-
 <section id="faq">
   <h2>שאלות נפוצות</h2>
-  <details><summary>האם PokerAdvisor חינמית?</summary><p>כן. היא חינמית לגמרי, בלי פרסומות, בלי רכישות בתוך האפליקציה ובלי הרשמה.</p></details><details><summary>האם בטוח להתקין APK מחוץ ל־Google Play?</summary><p>קובץ ה־APK מפורסם בדף ה־Releases הרשמי של האפליקציה ב־GitHub וחתום על ידי המפתח. אפשר לוודא שהקובץ מקורי בעזרת חתימת ה־SHA-256 שלמעלה.</p></details><details><summary>אפשר להשתמש בה בזמן משחק פוקר אונליין בכסף אמיתי?</summary><p>לא. PokerAdvisor מיועדת ללימוד ולניתוח ידיים. אתרי פוקר אוסרים עזרה בזמן אמת (RTA) בזמן משחק, ושימוש כזה עלול לגרום לסגירת החשבון.</p></details><details><summary>כמה התוצאות מדויקות?</summary><p>כל ניתוח מדמה 200,000 ידיים, ולכן הסיכוי לניצחון מדויק בערך ל־±0.2%. ההמלצה מניחה שהיריבים משחקים בטווח שבחרת ושהיד מגיעה עד הסוף.</p></details><details><summary>על אילו טלפונים היא עובדת?</summary><p>על כל טלפון אנדרואיד עם אנדרואיד 7.0 ומעלה. עדיין אין גרסה לאייפון.</p></details><details><summary>איך מעדכנים לגרסה חדשה?</summary><p>מורידים את ה־APK החדש מהדף הזה ומתקינים אותו מעל הישן. ההגדרות נשמרות.</p></details>
+  <details><summary>האם PokerAdvisor חינמית?</summary><p>כן. היא חינמית לגמרי, בלי פרסומות, בלי רכישות בתוך האפליקציה ובלי הרשמה.</p></details><details><summary>האם בטוח להתקין APK מחוץ ל־Google Play?</summary><p>קובץ ה־APK מפורסם בדף ה־Releases הרשמי של האפליקציה ב־GitHub וחתום על ידי המפתח. אפשר לוודא שהקובץ מקורי בעזרת חתימת ה־SHA-256 שלמעלה.</p></details><details><summary>אפשר להשתמש בה בזמן משחק פוקר אונליין בכסף אמיתי?</summary><p>לא. PokerAdvisor מיועדת ללימוד ולניתוח ידיים. אתרי פוקר אוסרים עזרה בזמן אמת (RTA) בזמן משחק, ושימוש כזה עלול לגרום לסגירת החשבון.</p></details><details><summary>כמה התוצאות מדויקות?</summary><p>כל ניתוח מדמה 200,000 ידיים, ולכן הסיכוי לניצחון מדויק בערך ל־±0.2%. ההמלצה מניחה שהיריבים משחקים בטווח שבחרת ושהיד מגיעה עד הסוף.</p></details><details><summary>על אילו טלפונים היא עובדת?</summary><p>על כל טלפון אנדרואיד עם אנדרואיד 7.0 ומעלה. באייפון ובאייפד היא רצה בתוך הדפדפן, עם אותם חישובים.</p></details><details><summary>איך מעדכנים לגרסה חדשה?</summary><p>מורידים את ה־APK החדש מהדף הזה ומתקינים אותו מעל הישן. ההגדרות נשמרות.</p></details>
 </section>
 
 <p class="disclaimer">PokerAdvisor היא כלי לימוד. היא לא אפליקציית הימורים ולא מאפשרת משחק בכסף אמיתי. אין להשתמש בה בזמן משחק בכסף אמיתי.</p>
@@ -131,7 +181,30 @@ footer a{color:var(--muted)}
 
 <footer>
   <p><a href="https://github.com/DanielE-1944/PokerAdvisor">קוד המקור ב־GitHub</a> · PokerAdvisor 1.0 · © 2026</p>
+  <p>Android הוא סימן מסחרי של Google LLC. ‏iPhone, ‏iPad ו־App Store הם סימנים מסחריים של Apple Inc.</p>
 </footer>
 </div>
+
+<dialog id="apkWarn" aria-labelledby="apkWarnT">
+  <h2 id="apkWarnT">הקובץ הזה מיועד לאנדרואיד בלבד</h2>
+  <p>הוא לא יותקן באייפון או באייפד.</p>
+  <div class="get">
+    <a class="main" href="/app/?lang=he">פתיחה באייפון</a>
+    <a id="apkAnyway" href="https://github.com/DanielE-1944/PokerAdvisor/releases/download/v1.0/PokerAdvisor-1.0.apk" download>הורדה בכל זאת</a>
+    <button type="button" id="apkCancel">ביטול</button>
+  </div>
+</dialog>
+<script>
+/* On Apple devices: warn before downloading an APK that cannot be installed there */
+(function () {
+  var w = document.getElementById('apkWarn');
+  if (document.documentElement.getAttribute('data-device') !== 'apple') return;
+  document.querySelector('nav a[href="#install"]').href = '#iphone';
+  if (!w.showModal) return;
+  document.querySelector('.dev.android').addEventListener('click', function (e) { e.preventDefault(); w.showModal(); });
+  document.getElementById('apkAnyway').addEventListener('click', function () { w.close(); });
+  document.getElementById('apkCancel').addEventListener('click', function () { w.close(); });
+})();
+</script>
 </body>
 </html>

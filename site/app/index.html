@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PokerAdvisor</title>
+<meta name="description" content="Texas Hold'em hand analyzer in the browser: chance to win, pot odds and the next move. For study only. Works offline.">
+<meta name="theme-color" content="#0b5d3b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PokerAdvisor">
+<link rel="canonical" href="https://pokeradvisorai.com/app/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <a id="home" class="brand" href="/"><img src="icon-192.png" alt="" width="36" height="36"><bdi dir="ltr">PokerAdvisor</bdi></a>
+    <button id="lang" type="button"></button>
+  </header>
+  <p class="tag" data-t="tagline"></p>
+
+  <section class="panel">
+    <h2 data-t="your_hand"></h2>
+    <div class="slots" id="hero"></div>
+    <h2 data-t="board"></h2>
+    <div class="slots" id="board"></div>
+    <p class="hint" data-t="pick_hint"></p>
+    <div class="picker" id="picker" dir="ltr"></div>
+  </section>
+
+  <section class="panel">
+    <h2 id="oppL" data-t="opponents"></h2>
+    <div class="step" role="group" aria-labelledby="oppL">
+      <button id="minus" type="button">−</button><output id="opps"></output><button id="plus" type="button">+</button>
+    </div>
+    <label for="range" data-t="range_label"></label>
+    <select id="range"></select>
+    <label for="pot" data-t="pot_label"></label>
+    <input id="pot" inputmode="decimal" placeholder="0" autocomplete="off">
+    <label for="call" data-t="call_label"></label>
+    <input id="call" inputmode="decimal" placeholder="0" autocomplete="off">
+  </section>
+
+  <div class="actions">
+    <button id="analyze" class="gold" type="button"></button>
+    <button id="clear" type="button" data-t="clear"></button>
+  </div>
+  <p id="error" class="error" role="alert" hidden></p>
+
+  <section class="panel" id="result" hidden>
+    <div id="equity" class="equity"></div>
+    <div class="equityL" data-t="equity_label"></div>
+    <div id="advice" class="advice" role="status"><div id="action"></div><p id="why"></p></div>
+    <div id="stats" class="stats"></div>
+    <h2 data-t="dist_title"></h2>
+    <div id="dist"></div>
+    <p id="note" class="hint"></p>
+  </section>
+
+  <section class="panel install" id="install" hidden>
+    <h2 data-t="i_title"></h2>
+    <ol><li data-t="i1"></li><li data-t="i2"></li><li data-t="i3"></li></ol>
+    <button id="hideInstall" type="button" data-t="i_hide"></button>
+  </section>
+
+  <p class="disc" data-t="disclaimer"></p>
+</main>
+<script src="strings.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

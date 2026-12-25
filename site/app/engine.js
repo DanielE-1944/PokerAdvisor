@@ -157,7 +157,8 @@
         a.action = 'bet';
         if (pot > 0) { a.size = pot * 2 / 3; a.reason = 'bet_sized'; } else a.reason = 'bet';
       }
-    } else if (equity >= a.fair * 0.9) { a.action = 'check'; a.reason = 'check'; }
+    } else if (equity > a.fair * 1.15) { a.action = 'check'; a.reason = 'check_above'; }
+    else if (equity >= a.fair * 0.9) { a.action = 'check'; a.reason = 'check'; }
     else { a.action = 'check_fold'; a.reason = 'check_fold'; }
     return a;
   }

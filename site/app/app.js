@@ -128,6 +128,7 @@
       case 'raise_sized': return fmt(S.ex_raise_sized[n], eq, a.opps, num(a.size));
       case 'bet': return fmt(S.ex_bet, eq);
       case 'bet_sized': return fmt(S.ex_bet_sized, eq, num(a.size));
+      case 'check_above': return fmt(S.ex_check_above, eq, pct(a.fair));
       case 'check': return fmt(S.ex_check, eq, pct(a.fair));
       default: return fmt(S.ex_check_fold, eq, pct(a.fair));
     }

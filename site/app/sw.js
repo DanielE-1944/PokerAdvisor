@@ -1,5 +1,5 @@
 // Change VERSION whenever any file in this folder changes.
-const VERSION = 'pokeradvisor-web-1.0';
+const VERSION = 'pokeradvisor-web-1.0.1';
 const FILES = ['./', 'style.css', 'app.js', 'engine.js', 'worker.js', 'strings.js', 'manifest.webmanifest',
   'icon-180.png', 'icon-192.png', 'icon-512.png'];
 

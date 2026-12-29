@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pot Odds Explained: Formula, Chart and Examples | PokerAdvisor</title>
+<meta name="description" content="How to calculate pot odds in Texas Hold'em: the formula, a bet-size chart, an outs table, a quick calculator and three worked examples.">
+<link rel="canonical" href="https://pokeradvisorai.com/pot-odds/">
+<link rel="alternate" hreflang="en" href="https://pokeradvisorai.com/pot-odds/">
+<link rel="alternate" hreflang="he" href="https://pokeradvisorai.com/he/pot-odds/">
+<link rel="alternate" hreflang="x-default" href="https://pokeradvisorai.com/pot-odds/">
+<meta name="theme-color" content="#063a25">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjkgOSA5MCA5MCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48cmVjdCB4PSI5IiB5PSI5IiB3aWR0aD0iOTAiIGhlaWdodD0iOTAiIHJ4PSIyMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+CjxkZWZzPjxyYWRpYWxHcmFkaWVudCBpZD0iZyIgY3g9IjAuNSIgY3k9IjAuMzgiIHI9IjAuNyI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTQ5MzVDIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDYzQTI1Ii8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSIxMDgiIGhlaWdodD0iMTA4IiBmaWxsPSJ1cmwoI2cpIi8+CjxnIHRyYW5zZm9ybT0icm90YXRlKC0xMyA0NC41IDU0KSI+PHBhdGggZD0iTTMzLjksMzQuNSBoMjEuMiBhMy40LDMuNCAwIDAgMSAzLjQsMy40IHYzMi4yIGEzLjQsMy40IDAgMCAxIC0zLjQsMy40IGgtMjEuMiBhMy40LDMuNCAwIDAgMSAtMy40LC0zLjQgdi0zMi4yIGEzLjQsMy40IDAgMCAxIDMuNCwtMy40IFoiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjQzlENkNGIiBzdHJva2Utd2lkdGg9IjAuNiIvPjwvZz4KPGcgdHJhbnNmb3JtPSJyb3RhdGUoLTEzIDQ0LjUgNTQpIj48cGF0aCBkPSJNNDMuMDAsNDQuMjAgQzQzLjAwLDQ0LjIwIDM1LjcwLDQ5LjIyIDM1LjcwLDUzLjc4IEMzNS43MCw1Ni41MiAzNy43MSw1OC4wNyAzOS42Miw1OC4wNyBDNDEuMDgsNTguMDcgNDIuMjcsNTcuMjUgNDIuNjMsNTYuMzQgTDQxLjU0LDYwLjYyIEw0NC40Niw2MC42MiBMNDMuMzcsNTYuMzQgQzQzLjczLDU3LjI1IDQ0LjkyLDU4LjA3IDQ2LjM4LDU4LjA3IEM0OC4yOSw1OC4wNyA1MC4zMCw1Ni41MiA1MC4zMCw1My43OCBDNTAuMzAsNDkuMjIgNDMuMDAsNDQuMjAgNDMuMDAsNDQuMjAgWiIgZmlsbD0iIzFBMUExQSIgZmlsbC1vcGFjaXR5PSIxIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMiA2MyA1OCkiPjxwYXRoIGQ9Ik01My4xOTk5OTk5OTk5OTk5OTYsMzkuNyBoMjEuMiBhMy40LDMuNCAwIDAgMSAzLjQsMy40IHYzMi4yIGEzLjQsMy40IDAgMCAxIC0zLjQsMy40IGgtMjEuMiBhMy40LDMuNCAwIDAgMSAtMy40LC0zLjQgdi0zMi4yIGEzLjQsMy40IDAgMCAxIDMuNCwtMy40IFoiIGZpbGw9IiMwMDAwMDAiIGZpbGwtb3BhY2l0eT0iMC4yIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMiA2MyA1OCkiPjxwYXRoIGQ9Ik01Mi40LDM4LjUgaDIxLjIgYTMuNCwzLjQgMCAwIDEgMy40LDMuNCB2MzIuMiBhMy40LDMuNCAwIDAgMSAtMy40LDMuNCBoLTIxLjIgYTMuNCwzLjQgMCAwIDEgLTMuNCwtMy40IHYtMzIuMiBhMy40LDMuNCAwIDAgMSAzLjQsLTMuNCBaIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZT0iI0M5RDZDRiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48L2c+CjxnIHRyYW5zZm9ybT0icm90YXRlKDEyIDYzIDU4KSI+PHBhdGggZD0iTTYzLjAwLDY2LjA2IEM2My4wMCw2Ni4wNiA1NC40MCw2MC4xNSA1NC40MCw1NC43NyBDNTQuNDAsNTEuNTUgNTYuNzcsNDkuNzIgNTkuMDIsNDkuNzIgQzYwLjg1LDQ5LjcyIDYyLjI1LDUwLjgwIDYzLjAwLDUyLjA5IEM2My43NSw1MC44MCA2NS4xNSw0OS43MiA2Ni45OCw0OS43MiBDNjkuMjMsNDkuNzIgNzEuNjAsNTEuNTUgNzEuNjAsNTQuNzcgQzcxLjYwLDYwLjE1IDYzLjAwLDY2LjA2IDYzLjAwLDY2LjA2IFoiIGZpbGw9IiNFMDNBM0EiIGZpbGwtb3BhY2l0eT0iMSIvPjwvZz4KPGNpcmNsZSBjeD0iNzEuNSIgY3k9IjM1LjUiIHI9IjkuMiIgZmlsbD0iIzA2M0EyNSIgZmlsbC1vcGFjaXR5PSIwLjM1Ii8+CjxjaXJjbGUgY3g9IjcxLjUiIGN5PSIzNS41IiByPSI4LjIiIGZpbGw9IiNGMkMxNEUiLz4KPHBhdGggZD0iTTY3LjksMzUuNyBMNzAuNCwzOC4zIEw3NS4zLDMyLjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBCNEEyRiIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L2c+PC9zdmc+" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pokeradvisorai.com/pot-odds/">
+<meta property="og:title" content="Pot Odds Explained: Formula, Chart and Examples | PokerAdvisor">
+<meta property="og:description" content="How to calculate pot odds in Texas Hold'em: the formula, a bet-size chart, an outs table, a quick calculator and three worked examples.">
+<meta property="og:image" content="https://pokeradvisorai.com/img/screenshot.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--felt:#0b5d3b;--felt2:#063a25;--text:#f3f7f4;--muted:#b9d3c4;--gold:#f2c14e;--panel:rgba(0,0,0,.22)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65;
+ background:var(--felt2) radial-gradient(ellipse 120% 60% at 50% 0,var(--felt),var(--felt2) 70%) no-repeat}
+a{color:var(--gold)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:800;font-size:1.25rem}
+.brand img{width:40px;height:40px;border-radius:10px}
+.brand span{color:var(--gold)}
+.lang{border:1px solid var(--muted);border-radius:8px;padding:4px 12px;color:var(--text);text-decoration:none;font-size:.95rem}
+h1{font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.2;margin:28px 0 14px}
+h2{font-size:1.5rem;line-height:1.3;margin:44px 0 12px}
+h3{font-size:1.15rem;margin:28px 0 8px}
+.lead{font-size:1.12rem;color:var(--muted);margin:0 0 22px}
+.formula,.calc,.cta{background:var(--panel);border-radius:14px;padding:18px}
+.formula{font-size:1.15rem;font-weight:700;text-align:center}
+.calc{margin-top:22px}
+.calc h2{margin:0 0 14px;font-size:1.25rem}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fields label{display:block;font-size:.95rem;color:var(--muted)}
+.fields input{display:block;width:100%;margin-top:6px;padding:11px 12px;border-radius:10px;border:1px solid var(--muted);background:rgba(0,0,0,.3);color:var(--text);font:inherit;font-size:1.1rem}
+.fields input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.calc output{display:block;margin-top:16px;font-size:1.05rem}
+.calc output b{font-size:1.5rem;color:var(--gold)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
+th,td{padding:10px 12px;text-align:start;border-bottom:1px solid rgba(255,255,255,.08)}
+thead th{color:var(--muted);font-size:.9rem}
+.note{color:var(--muted);font-size:.92rem}
+li{margin:6px 0}
+.cta{margin-top:44px}
+.cta h2{margin:0 0 6px;font-size:1.3rem}
+.cta p{margin:0 0 16px;color:var(--muted)}
+.cta a{display:inline-block;white-space:nowrap}
+.btn{background:var(--gold);color:#1d1d1d;text-decoration:none;font-weight:800;padding:13px 22px;border-radius:12px;margin:0 0 12px;margin-inline-end:14px}
+.disclaimer{background:rgba(224,82,82,.14);border-inline-start:4px solid #e05252;border-radius:10px;padding:12px 16px;margin-top:32px}
+footer{padding:26px 0 40px;color:var(--muted);font-size:.9rem;text-align:center}
+footer a{color:var(--muted)}
+@media(max-width:480px){th,td{padding:9px 8px;font-size:.9rem}thead th{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="/"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjkgOSA5MCA5MCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48cmVjdCB4PSI5IiB5PSI5IiB3aWR0aD0iOTAiIGhlaWdodD0iOTAiIHJ4PSIyMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+CjxkZWZzPjxyYWRpYWxHcmFkaWVudCBpZD0iZyIgY3g9IjAuNSIgY3k9IjAuMzgiIHI9IjAuNyI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTQ5MzVDIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDYzQTI1Ii8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSIxMDgiIGhlaWdodD0iMTA4IiBmaWxsPSJ1cmwoI2cpIi8+CjxnIHRyYW5zZm9ybT0icm90YXRlKC0xMyA0NC41IDU0KSI+PHBhdGggZD0iTTMzLjksMzQuNSBoMjEuMiBhMy40LDMuNCAwIDAgMSAzLjQsMy40IHYzMi4yIGEzLjQsMy40IDAgMCAxIC0zLjQsMy40IGgtMjEuMiBhMy40LDMuNCAwIDAgMSAtMy40LC0zLjQgdi0zMi4yIGEzLjQsMy40IDAgMCAxIDMuNCwtMy40IFoiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjQzlENkNGIiBzdHJva2Utd2lkdGg9IjAuNiIvPjwvZz4KPGcgdHJhbnNmb3JtPSJyb3RhdGUoLTEzIDQ0LjUgNTQpIj48cGF0aCBkPSJNNDMuMDAsNDQuMjAgQzQzLjAwLDQ0LjIwIDM1LjcwLDQ5LjIyIDM1LjcwLDUzLjc4IEMzNS43MCw1Ni41MiAzNy43MSw1OC4wNyAzOS42Miw1OC4wNyBDNDEuMDgsNTguMDcgNDIuMjcsNTcuMjUgNDIuNjMsNTYuMzQgTDQxLjU0LDYwLjYyIEw0NC40Niw2MC42MiBMNDMuMzcsNTYuMzQgQzQzLjczLDU3LjI1IDQ0LjkyLDU4LjA3IDQ2LjM4LDU4LjA3IEM0OC4yOSw1OC4wNyA1MC4zMCw1Ni41MiA1MC4zMCw1My43OCBDNTAuMzAsNDkuMjIgNDMuMDAsNDQuMjAgNDMuMDAsNDQuMjAgWiIgZmlsbD0iIzFBMUExQSIgZmlsbC1vcGFjaXR5PSIxIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMiA2MyA1OCkiPjxwYXRoIGQ9Ik01My4xOTk5OTk5OTk5OTk5OTYsMzkuNyBoMjEuMiBhMy40LDMuNCAwIDAgMSAzLjQsMy40IHYzMi4yIGEzLjQsMy40IDAgMCAxIC0zLjQsMy40IGgtMjEuMiBhMy40LDMuNCAwIDAgMSAtMy40LC0zLjQgdi0zMi4yIGEzLjQsMy40IDAgMCAxIDMuNCwtMy40IFoiIGZpbGw9IiMwMDAwMDAiIGZpbGwtb3BhY2l0eT0iMC4yIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMiA2MyA1OCkiPjxwYXRoIGQ9Ik01Mi40LDM4LjUgaDIxLjIgYTMuNCwzLjQgMCAwIDEgMy40LDMuNCB2MzIuMiBhMy40LDMuNCAwIDAgMSAtMy40LDMuNCBoLTIxLjIgYTMuNCwzLjQgMCAwIDEgLTMuNCwtMy40IHYtMzIuMiBhMy40LDMuNCAwIDAgMSAzLjQsLTMuNCBaIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZT0iI0M5RDZDRiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48L2c+CjxnIHRyYW5zZm9ybT0icm90YXRlKDEyIDYzIDU4KSI+PHBhdGggZD0iTTYzLjAwLDY2LjA2IEM2My4wMCw2Ni4wNiA1NC40MCw2MC4xNSA1NC40MCw1NC43NyBDNTQuNDAsNTEuNTUgNTYuNzcsNDkuNzIgNTkuMDIsNDkuNzIgQzYwLjg1LDQ5LjcyIDYyLjI1LDUwLjgwIDYzLjAwLDUyLjA5IEM2My43NSw1MC44MCA2NS4xNSw0OS43MiA2Ni45OCw0OS43MiBDNjkuMjMsNDkuNzIgNzEuNjAsNTEuNTUgNzEuNjAsNTQuNzcgQzcxLjYwLDYwLjE1IDYzLjAwLDY2LjA2IDYzLjAwLDY2LjA2IFoiIGZpbGw9IiNFMDNBM0EiIGZpbGwtb3BhY2l0eT0iMSIvPjwvZz4KPGNpcmNsZSBjeD0iNzEuNSIgY3k9IjM1LjUiIHI9IjkuMiIgZmlsbD0iIzA2M0EyNSIgZmlsbC1vcGFjaXR5PSIwLjM1Ii8+CjxjaXJjbGUgY3g9IjcxLjUiIGN5PSIzNS41IiByPSI4LjIiIGZpbGw9IiNGMkMxNEUiLz4KPHBhdGggZD0iTTY3LjksMzUuNyBMNzAuNCwzOC4zIEw3NS4zLDMyLjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBCNEEyRiIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L2c+PC9zdmc+" alt="" width="40" height="40"><bdi dir="ltr">Poker<span>Advisor</span></bdi></a>
+  <a class="lang" href="/he/pot-odds/" hreflang="he" lang="he" title="Hebrew">עברית</a>
+</header>
+
+<main>
+<h1>Pot odds explained, with a chart and examples</h1>
+<p class="lead">Pot odds tell you how often you must win for a call to break even. Divide the price of the call by the size of the pot after you call.</p>
+<p class="formula">Win chance needed = call ÷ (pot + bet + call)</p>
+
+<div class="calc">
+  <h2>Pot odds calculator</h2>
+  <div class="fields">
+    <label>Pot before the bet<input id="pot" type="number" inputmode="decimal" min="0" step="any" value="80"></label>
+    <label>Opponent's bet<input id="bet" type="number" inputmode="decimal" min="0" step="any" value="40"></label>
+  </div>
+  <output id="res" for="pot bet"></output>
+</div>
+
+<p>Say the pot is 80 and your opponent bets 40. You pay 40 to play for a final pot of 80 + 40 + 40 = 160. 40 ÷ 160 = 25%, so you need to win at least one time in four.</p>
+
+<h2>Pot odds chart by bet size</h2>
+<p>The answer depends only on how big the bet is compared with the pot, so a few numbers cover most hands.</p>
+<table>
+  <thead><tr><th scope="col">Bet size</th><th scope="col">Win chance needed</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">1/4 pot</th><td>16.7%</td></tr>
+    <tr><th scope="row">1/3 pot</th><td>20%</td></tr>
+    <tr><th scope="row">1/2 pot</th><td>25%</td></tr>
+    <tr><th scope="row">2/3 pot</th><td>28.6%</td></tr>
+    <tr><th scope="row">3/4 pot</th><td>30%</td></tr>
+    <tr><th scope="row">Full pot</th><td>33.3%</td></tr>
+    <tr><th scope="row">1.5× pot</th><td>37.5%</td></tr>
+    <tr><th scope="row">2× pot</th><td>40%</td></tr>
+  </tbody>
+</table>
+
+<h2>Your chance to hit: the outs table</h2>
+<p>Outs are the unseen cards that complete your hand. Count them, then find your chance here.</p>
+<table>
+  <thead><tr><th scope="col">Draw</th><th scope="col">Outs</th><th scope="col">Next card (flop)</th><th scope="col">Next card (turn)</th><th scope="col">Flop to river</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Pair to three of a kind</th><td>2</td><td>4.3%</td><td>4.3%</td><td>8.4%</td></tr>
+    <tr><th scope="row">Gutshot straight draw</th><td>4</td><td>8.5%</td><td>8.7%</td><td>16.5%</td></tr>
+    <tr><th scope="row">Open-ended straight draw</th><td>8</td><td>17.0%</td><td>17.4%</td><td>31.5%</td></tr>
+    <tr><th scope="row">Flush draw</th><td>9</td><td>19.1%</td><td>19.6%</td><td>35.0%</td></tr>
+    <tr><th scope="row">Flush draw + gutshot</th><td>12</td><td>25.5%</td><td>26.1%</td><td>45.0%</td></tr>
+    <tr><th scope="row">Flush draw + open-ended</th><td>15</td><td>31.9%</td><td>32.6%</td><td>54.1%</td></tr>
+  </tbody>
+</table>
+<p>At the table, use the shortcut: outs × 2 for one card, outs × 4 for two cards. It runs slightly high when you have more than 8 outs and two cards to come.</p>
+<p><b>Use “flop to river” only when no more betting is possible</b>, for example when someone is all-in. Otherwise you may have to pay again on the turn to see the river.</p>
+
+<h2>Three worked examples</h2>
+<h3>1. Flush draw on the turn: fold</h3>
+<p>You hold 9♠ 8♠ on A♠ 6♠ 2♦ K♣. The pot is 80 and your opponent bets 40.</p>
+<ul>
+  <li>Price: 40 ÷ 160 = 25%.</li>
+  <li>Chance to hit: 9 ÷ 46 = 19.6%.</li>
+</ul>
+<p>19.6% is less than 25%, so on price alone this is a fold. Calling loses about 9 chips on average. It breaks even only if you expect to win about 44 more chips on the river when you hit. That extra money is called <b>implied odds</b>.</p>
+
+<h3>2. Straight draw against an all-in: call</h3>
+<p>You hold 9♠ 8♦ on 7♣ 6♥ 2♠. The pot is 100 and your opponent goes all-in for 50.</p>
+<ul>
+  <li>Price: 50 ÷ 200 = 25%.</li>
+  <li>Chance to hit any 5 or 10 by the river: 31.5%.</li>
+  <li>Exact win chance if your opponent shows K♣ K♥: 34.2%, because you can also make two pair or three of a kind.</li>
+</ul>
+<p>34.2% is more than 25%, so you call. On average the call earns 0.342 × 200 − 50 ≈ 18 chips.</p>
+
+<h3>3. River bet when you can only beat a bluff</h3>
+<p>The pot is 90 and your opponent bets 60. No cards are left to come, so outs no longer matter.</p>
+<ul>
+  <li>Price: 60 ÷ 210 = 28.6%.</li>
+</ul>
+<p>Call only if you think your opponent is bluffing more than 28.6% of the time.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+  <li><b>Leaving out your own call.</b> With 80 in the pot and a bet of 40, the price is 40 ÷ 160, not 40 ÷ 120.</li>
+  <li><b>Counting outs that don’t win.</b> A card that completes your straight may also give your opponent a flush.</li>
+  <li><b>Mixing up ratios and percentages.</b> Odds of 3 to 1 mean 25%, not 33%: 1 ÷ (3 + 1).</li>
+</ul>
+
+<div class="cta">
+  <h2>Check your own hand</h2>
+  <p>PokerAdvisor works out your win chance and the pot odds together, against up to 8 opponents. It's free, with no sign-up.</p>
+  <a class="btn" href="/app/?lang=en">Open the calculator</a>
+  <a href="/">About the app</a>
+</div>
+
+<p class="disclaimer">PokerAdvisor is a study tool. Do not use it during real-money games.</p>
+</main>
+
+<footer><p><a href="https://github.com/DanielE-1944/PokerAdvisor">Source code on GitHub</a> · © 2026</p></footer>
+</div>
+<script>
+(function () {
+  var pot = document.getElementById('pot'), bet = document.getElementById('bet'), res = document.getElementById('res');
+  function show() {
+    var a = parseFloat(pot.value), b = parseFloat(bet.value);
+    if (!(a > 0 && b > 0)) { res.textContent = 'Enter a pot and a bet above zero.'; return; }
+    var p = String(Math.round(1000 * b / (a + 2 * b)) / 10);
+    res.innerHTML = 'You need to win at least <b>'+p+'%</b> of the time to call.';
+  }
+  pot.addEventListener('input', show); bet.addEventListener('input', show); show();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מה זה Pot Odds בפוקר? נוסחה, טבלה ודוגמאות | PokerAdvisor</title>
+<meta name="description" content="איך מחשבים Pot Odds (יחס קופה) בטקסס הולדם: הנוסחה, טבלה לפי גודל הימור, טבלת אאוטים, מחשבון קצר ושלוש דוגמאות פתורות.">
+<link rel="canonical" href="https://pokeradvisorai.com/he/pot-odds/">
+<link rel="alternate" hreflang="en" href="https://pokeradvisorai.com/pot-odds/">
+<link rel="alternate" hreflang="he" href="https://pokeradvisorai.com/he/pot-odds/">
+<link rel="alternate" hreflang="x-default" href="https://pokeradvisorai.com/pot-odds/">
+<meta name="theme-color" content="#063a25">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjkgOSA5MCA5MCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48cmVjdCB4PSI5IiB5PSI5IiB3aWR0aD0iOTAiIGhlaWdodD0iOTAiIHJ4PSIyMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+CjxkZWZzPjxyYWRpYWxHcmFkaWVudCBpZD0iZyIgY3g9IjAuNSIgY3k9IjAuMzgiIHI9IjAuNyI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTQ5MzVDIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDYzQTI1Ii8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSIxMDgiIGhlaWdodD0iMTA4IiBmaWxsPSJ1cmwoI2cpIi8+CjxnIHRyYW5zZm9ybT0icm90YXRlKC0xMyA0NC41IDU0KSI+PHBhdGggZD0iTTMzLjksMzQuNSBoMjEuMiBhMy40LDMuNCAwIDAgMSAzLjQsMy40IHYzMi4yIGEzLjQsMy40IDAgMCAxIC0zLjQsMy40IGgtMjEuMiBhMy40LDMuNCAwIDAgMSAtMy40LC0zLjQgdi0zMi4yIGEzLjQsMy40IDAgMCAxIDMuNCwtMy40IFoiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjQzlENkNGIiBzdHJva2Utd2lkdGg9IjAuNiIvPjwvZz4KPGcgdHJhbnNmb3JtPSJyb3RhdGUoLTEzIDQ0LjUgNTQpIj48cGF0aCBkPSJNNDMuMDAsNDQuMjAgQzQzLjAwLDQ0LjIwIDM1LjcwLDQ5LjIyIDM1LjcwLDUzLjc4IEMzNS43MCw1Ni41MiAzNy43MSw1OC4wNyAzOS42Miw1OC4wNyBDNDEuMDgsNTguMDcgNDIuMjcsNTcuMjUgNDIuNjMsNTYuMzQgTDQxLjU0LDYwLjYyIEw0NC40Niw2MC42MiBMNDMuMzcsNTYuMzQgQzQzLjczLDU3LjI1IDQ0LjkyLDU4LjA3IDQ2LjM4LDU4LjA3IEM0OC4yOSw1OC4wNyA1MC4zMCw1Ni41MiA1MC4zMCw1My43OCBDNTAuMzAsNDkuMjIgNDMuMDAsNDQuMjAgNDMuMDAsNDQuMjAgWiIgZmlsbD0iIzFBMUExQSIgZmlsbC1vcGFjaXR5PSIxIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMiA2MyA1OCkiPjxwYXRoIGQ9Ik01My4xOTk5OTk5OTk5OTk5OTYsMzkuNyBoMjEuMiBhMy40LDMuNCAwIDAgMSAzLjQsMy40IHYzMi4yIGEzLjQsMy40IDAgMCAxIC0zLjQsMy40IGgtMjEuMiBhMy40LDMuNCAwIDAgMSAtMy40LC0zLjQgdi0zMi4yIGEzLjQsMy40IDAgMCAxIDMuNCwtMy40IFoiIGZpbGw9IiMwMDAwMDAiIGZpbGwtb3BhY2l0eT0iMC4yIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMiA2MyA1OCkiPjxwYXRoIGQ9Ik01Mi40LDM4LjUgaDIxLjIgYTMuNCwzLjQgMCAwIDEgMy40LDMuNCB2MzIuMiBhMy40LDMuNCAwIDAgMSAtMy40LDMuNCBoLTIxLjIgYTMuNCwzLjQgMCAwIDEgLTMuNCwtMy40IHYtMzIuMiBhMy40LDMuNCAwIDAgMSAzLjQsLTMuNCBaIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZT0iI0M5RDZDRiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48L2c+CjxnIHRyYW5zZm9ybT0icm90YXRlKDEyIDYzIDU4KSI+PHBhdGggZD0iTTYzLjAwLDY2LjA2IEM2My4wMCw2Ni4wNiA1NC40MCw2MC4xNSA1NC40MCw1NC43NyBDNTQuNDAsNTEuNTUgNTYuNzcsNDkuNzIgNTkuMDIsNDkuNzIgQzYwLjg1LDQ5LjcyIDYyLjI1LDUwLjgwIDYzLjAwLDUyLjA5IEM2My43NSw1MC44MCA2NS4xNSw0OS43MiA2Ni45OCw0OS43MiBDNjkuMjMsNDkuNzIgNzEuNjAsNTEuNTUgNzEuNjAsNTQuNzcgQzcxLjYwLDYwLjE1IDYzLjAwLDY2LjA2IDYzLjAwLDY2LjA2IFoiIGZpbGw9IiNFMDNBM0EiIGZpbGwtb3BhY2l0eT0iMSIvPjwvZz4KPGNpcmNsZSBjeD0iNzEuNSIgY3k9IjM1LjUiIHI9IjkuMiIgZmlsbD0iIzA2M0EyNSIgZmlsbC1vcGFjaXR5PSIwLjM1Ii8+CjxjaXJjbGUgY3g9IjcxLjUiIGN5PSIzNS41IiByPSI4LjIiIGZpbGw9IiNGMkMxNEUiLz4KPHBhdGggZD0iTTY3LjksMzUuNyBMNzAuNCwzOC4zIEw3NS4zLDMyLjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBCNEEyRiIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L2c+PC9zdmc+" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pokeradvisorai.com/he/pot-odds/">
+<meta property="og:title" content="מה זה Pot Odds בפוקר? נוסחה, טבלה ודוגמאות | PokerAdvisor">
+<meta property="og:description" content="איך מחשבים Pot Odds (יחס קופה) בטקסס הולדם: הנוסחה, טבלה לפי גודל הימור, טבלת אאוטים, מחשבון קצר ושלוש דוגמאות פתורות.">
+<meta property="og:image" content="https://pokeradvisorai.com/img/screenshot.png">
+<meta property="og:locale" content="he_IL">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--felt:#0b5d3b;--felt2:#063a25;--text:#f3f7f4;--muted:#b9d3c4;--gold:#f2c14e;--panel:rgba(0,0,0,.22)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65;
+ background:var(--felt2) radial-gradient(ellipse 120% 60% at 50% 0,var(--felt),var(--felt2) 70%) no-repeat}
+a{color:var(--gold)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:800;font-size:1.25rem}
+.brand img{width:40px;height:40px;border-radius:10px}
+.brand span{color:var(--gold)}
+.lang{border:1px solid var(--muted);border-radius:8px;padding:4px 12px;color:var(--text);text-decoration:none;font-size:.95rem}
+h1{font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.2;margin:28px 0 14px}
+h2{font-size:1.5rem;line-height:1.3;margin:44px 0 12px}
+h3{font-size:1.15rem;margin:28px 0 8px}
+.lead{font-size:1.12rem;color:var(--muted);margin:0 0 22px}
+.formula,.calc,.cta{background:var(--panel);border-radius:14px;padding:18px}
+.formula{font-size:1.15rem;font-weight:700;text-align:center}
+.calc{margin-top:22px}
+.calc h2{margin:0 0 14px;font-size:1.25rem}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fields label{display:block;font-size:.95rem;color:var(--muted)}
+.fields input{display:block;width:100%;margin-top:6px;padding:11px 12px;border-radius:10px;border:1px solid var(--muted);background:rgba(0,0,0,.3);color:var(--text);font:inherit;font-size:1.1rem}
+.fields input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.calc output{display:block;margin-top:16px;font-size:1.05rem}
+.calc output b{font-size:1.5rem;color:var(--gold)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
+th,td{padding:10px 12px;text-align:start;border-bottom:1px solid rgba(255,255,255,.08)}
+thead th{color:var(--muted);font-size:.9rem}
+.note{color:var(--muted);font-size:.92rem}
+li{margin:6px 0}
+.cta{margin-top:44px}
+.cta h2{margin:0 0 6px;font-size:1.3rem}
+.cta p{margin:0 0 16px;color:var(--muted)}
+.cta a{display:inline-block;white-space:nowrap}
+.btn{background:var(--gold);color:#1d1d1d;text-decoration:none;font-weight:800;padding:13px 22px;border-radius:12px;margin:0 0 12px;margin-inline-end:14px}
+.disclaimer{background:rgba(224,82,82,.14);border-inline-start:4px solid #e05252;border-radius:10px;padding:12px 16px;margin-top:32px}
+footer{padding:26px 0 40px;color:var(--muted);font-size:.9rem;text-align:center}
+footer a{color:var(--muted)}
+@media(max-width:480px){th,td{padding:9px 8px;font-size:.9rem}thead th{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="/he/"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjkgOSA5MCA5MCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjIj48cmVjdCB4PSI5IiB5PSI5IiB3aWR0aD0iOTAiIGhlaWdodD0iOTAiIHJ4PSIyMiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjKSI+CjxkZWZzPjxyYWRpYWxHcmFkaWVudCBpZD0iZyIgY3g9IjAuNSIgY3k9IjAuMzgiIHI9IjAuNyI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTQ5MzVDIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDYzQTI1Ii8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSIxMDgiIGhlaWdodD0iMTA4IiBmaWxsPSJ1cmwoI2cpIi8+CjxnIHRyYW5zZm9ybT0icm90YXRlKC0xMyA0NC41IDU0KSI+PHBhdGggZD0iTTMzLjksMzQuNSBoMjEuMiBhMy40LDMuNCAwIDAgMSAzLjQsMy40IHYzMi4yIGEzLjQsMy40IDAgMCAxIC0zLjQsMy40IGgtMjEuMiBhMy40LDMuNCAwIDAgMSAtMy40LC0zLjQgdi0zMi4yIGEzLjQsMy40IDAgMCAxIDMuNCwtMy40IFoiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjQzlENkNGIiBzdHJva2Utd2lkdGg9IjAuNiIvPjwvZz4KPGcgdHJhbnNmb3JtPSJyb3RhdGUoLTEzIDQ0LjUgNTQpIj48cGF0aCBkPSJNNDMuMDAsNDQuMjAgQzQzLjAwLDQ0LjIwIDM1LjcwLDQ5LjIyIDM1LjcwLDUzLjc4IEMzNS43MCw1Ni41MiAzNy43MSw1OC4wNyAzOS42Miw1OC4wNyBDNDEuMDgsNTguMDcgNDIuMjcsNTcuMjUgNDIuNjMsNTYuMzQgTDQxLjU0LDYwLjYyIEw0NC40Niw2MC42MiBMNDMuMzcsNTYuMzQgQzQzLjczLDU3LjI1IDQ0LjkyLDU4LjA3IDQ2LjM4LDU4LjA3IEM0OC4yOSw1OC4wNyA1MC4zMCw1Ni41MiA1MC4zMCw1My43OCBDNTAuMzAsNDkuMjIgNDMuMDAsNDQuMjAgNDMuMDAsNDQuMjAgWiIgZmlsbD0iIzFBMUExQSIgZmlsbC1vcGFjaXR5PSIxIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMiA2MyA1OCkiPjxwYXRoIGQ9Ik01My4xOTk5OTk5OTk5OTk5OTYsMzkuNyBoMjEuMiBhMy40LDMuNCAwIDAgMSAzLjQsMy40IHYzMi4yIGEzLjQsMy40IDAgMCAxIC0zLjQsMy40IGgtMjEuMiBhMy40LDMuNCAwIDAgMSAtMy40LC0zLjQgdi0zMi4yIGEzLjQsMy40IDAgMCAxIDMuNCwtMy40IFoiIGZpbGw9IiMwMDAwMDAiIGZpbGwtb3BhY2l0eT0iMC4yIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMiA2MyA1OCkiPjxwYXRoIGQ9Ik01Mi40LDM4LjUgaDIxLjIgYTMuNCwzLjQgMCAwIDEgMy40LDMuNCB2MzIuMiBhMy40LDMuNCAwIDAgMSAtMy40LDMuNCBoLTIxLjIgYTMuNCwzLjQgMCAwIDEgLTMuNCwtMy40IHYtMzIuMiBhMy40LDMuNCAwIDAgMSAzLjQsLTMuNCBaIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZT0iI0M5RDZDRiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48L2c+CjxnIHRyYW5zZm9ybT0icm90YXRlKDEyIDYzIDU4KSI+PHBhdGggZD0iTTYzLjAwLDY2LjA2IEM2My4wMCw2Ni4wNiA1NC40MCw2MC4xNSA1NC40MCw1NC43NyBDNTQuNDAsNTEuNTUgNTYuNzcsNDkuNzIgNTkuMDIsNDkuNzIgQzYwLjg1LDQ5LjcyIDYyLjI1LDUwLjgwIDYzLjAwLDUyLjA5IEM2My43NSw1MC44MCA2NS4xNSw0OS43MiA2Ni45OCw0OS43MiBDNjkuMjMsNDkuNzIgNzEuNjAsNTEuNTUgNzEuNjAsNTQuNzcgQzcxLjYwLDYwLjE1IDYzLjAwLDY2LjA2IDYzLjAwLDY2LjA2IFoiIGZpbGw9IiNFMDNBM0EiIGZpbGwtb3BhY2l0eT0iMSIvPjwvZz4KPGNpcmNsZSBjeD0iNzEuNSIgY3k9IjM1LjUiIHI9IjkuMiIgZmlsbD0iIzA2M0EyNSIgZmlsbC1vcGFjaXR5PSIwLjM1Ii8+CjxjaXJjbGUgY3g9IjcxLjUiIGN5PSIzNS41IiByPSI4LjIiIGZpbGw9IiNGMkMxNEUiLz4KPHBhdGggZD0iTTY3LjksMzUuNyBMNzAuNCwzOC4zIEw3NS4zLDMyLjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBCNEEyRiIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L2c+PC9zdmc+" alt="" width="40" height="40"><bdi dir="ltr">Poker<span>Advisor</span></bdi></a>
+  <a class="lang" href="/pot-odds/" hreflang="en" lang="en" title="אנגלית">English</a>
+</header>
+
+<main>
+<h1>מה זה Pot Odds בפוקר, ואיך מחשבים</h1>
+<p class="lead">Pot Odds (יחס קופה) אומר באיזה אחוז מהפעמים צריך לנצח כדי שהשוואה לא תפסיד כסף. מחלקים את מחיר ההשוואה בגודל הקופה אחרי שהשווית.</p>
+<p class="formula">הסיכוי הדרוש = השוואה ÷ (קופה + הימור + השוואה)</p>
+
+<div class="calc">
+  <h2>מחשבון Pot Odds</h2>
+  <div class="fields">
+    <label>הקופה לפני ההימור<input id="pot" type="number" inputmode="decimal" min="0" step="any" value="80"></label>
+    <label>ההימור של היריב<input id="bet" type="number" inputmode="decimal" min="0" step="any" value="40"></label>
+  </div>
+  <output id="res" for="pot bet"></output>
+</div>
+
+<p>נניח שבקופה יש 80 והיריב מהמר 40. משלמים 40 כדי לשחק על קופה סופית של <bdi dir="ltr">80 + 40 + 40 = 160</bdi>. החישוב הוא <bdi dir="ltr">40 ÷ 160 = 25%</bdi>, כלומר צריך לנצח לפחות פעם אחת מכל ארבע.</p>
+
+<h2>טבלת Pot Odds לפי גודל ההימור</h2>
+<p>התוצאה תלויה רק ביחס בין ההימור לקופה, ולכן כמה מספרים מכסים את רוב הידיים.</p>
+<table>
+  <thead><tr><th scope="col">גודל ההימור</th><th scope="col">הסיכוי הדרוש</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">רבע קופה</th><td><bdi dir="ltr">16.7%</bdi></td></tr>
+    <tr><th scope="row">שליש קופה</th><td><bdi dir="ltr">20%</bdi></td></tr>
+    <tr><th scope="row">חצי קופה</th><td><bdi dir="ltr">25%</bdi></td></tr>
+    <tr><th scope="row">שני שלישים</th><td><bdi dir="ltr">28.6%</bdi></td></tr>
+    <tr><th scope="row">שלושה רבעים</th><td><bdi dir="ltr">30%</bdi></td></tr>
+    <tr><th scope="row">קופה מלאה</th><td><bdi dir="ltr">33.3%</bdi></td></tr>
+    <tr><th scope="row">פי 1.5 מהקופה</th><td><bdi dir="ltr">37.5%</bdi></td></tr>
+    <tr><th scope="row">פי 2 מהקופה</th><td><bdi dir="ltr">40%</bdi></td></tr>
+  </tbody>
+</table>
+
+<h2>הסיכוי להשלים את היד: טבלת אאוטים</h2>
+<p>אאוטים (Outs) הם הקלפים שעוד לא נראו ומשלימים את היד. סופרים אותם ומוצאים את הסיכוי בטבלה.</p>
+<table>
+  <thead><tr><th scope="col">היד</th><th scope="col">אאוטים</th><th scope="col">הקלף הבא (מהפלופ)</th><th scope="col">הקלף הבא (מהטרן)</th><th scope="col">מהפלופ עד הריבר</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">זוג לשלישייה</th><td>2</td><td><bdi dir="ltr">4.3%</bdi></td><td><bdi dir="ltr">4.3%</bdi></td><td><bdi dir="ltr">8.4%</bdi></td></tr>
+    <tr><th scope="row">סטרייט באמצע (Gutshot)</th><td>4</td><td><bdi dir="ltr">8.5%</bdi></td><td><bdi dir="ltr">8.7%</bdi></td><td><bdi dir="ltr">16.5%</bdi></td></tr>
+    <tr><th scope="row">סטרייט פתוח משני הצדדים</th><td>8</td><td><bdi dir="ltr">17.0%</bdi></td><td><bdi dir="ltr">17.4%</bdi></td><td><bdi dir="ltr">31.5%</bdi></td></tr>
+    <tr><th scope="row">משיכה לפלאש</th><td>9</td><td><bdi dir="ltr">19.1%</bdi></td><td><bdi dir="ltr">19.6%</bdi></td><td><bdi dir="ltr">35.0%</bdi></td></tr>
+    <tr><th scope="row">פלאש + Gutshot</th><td>12</td><td><bdi dir="ltr">25.5%</bdi></td><td><bdi dir="ltr">26.1%</bdi></td><td><bdi dir="ltr">45.0%</bdi></td></tr>
+    <tr><th scope="row">פלאש + סטרייט פתוח</th><td>15</td><td><bdi dir="ltr">31.9%</bdi></td><td><bdi dir="ltr">32.6%</bdi></td><td><bdi dir="ltr">54.1%</bdi></td></tr>
+  </tbody>
+</table>
+<p>ליד השולחן אפשר להשתמש בקיצור: אאוטים כפול 2 לקלף אחד, וכפול 4 לשני קלפים. כשיש יותר מ־8 אאוטים ושני קלפים בדרך, הקיצור נותן תוצאה מעט גבוהה מדי.</p>
+<p><b>בעמודה “מהפלופ עד הריבר” משתמשים רק כשאין יותר הימורים</b>, למשל כשמישהו באול־אין. אחרת ייתכן שתצטרך לשלם שוב בטרן כדי לראות את הריבר.</p>
+
+<h2>שלוש דוגמאות פתורות</h2>
+<h3>1. משיכה לפלאש בטרן: לוותר</h3>
+<p>ביד <bdi dir="ltr">9♠ 8♠</bdi> ועל השולחן <bdi dir="ltr">A♠ 6♠ 2♦ K♣</bdi>. בקופה 80, והיריב מהמר 40.</p>
+<ul>
+  <li>המחיר: <bdi dir="ltr">40 ÷ 160 = 25%</bdi>.</li>
+  <li>הסיכוי להשלים פלאש: <bdi dir="ltr">9 ÷ 46 = 19.6%</bdi>.</li>
+</ul>
+<p><bdi dir="ltr">19.6%</bdi> נמוך מ־<bdi dir="ltr">25%</bdi>, ולכן לפי המחיר בלבד מוותרים. השוואה מפסידה בממוצע בערך 9 צ׳יפים. היא מתאזנת רק אם צפוי לך רווח של עוד 44 צ׳יפים בערך בריבר כשהפלאש מגיע. לרווח הנוסף הזה קוראים <b>Implied Odds</b>.</p>
+
+<h3>2. משיכה לסטרייט מול אול־אין: להשוות</h3>
+<p>ביד <bdi dir="ltr">9♠ 8♦</bdi> ועל השולחן <bdi dir="ltr">7♣ 6♥ 2♠</bdi>. בקופה 100, והיריב נכנס אול־אין עם 50.</p>
+<ul>
+  <li>המחיר: <bdi dir="ltr">50 ÷ 200 = 25%</bdi>.</li>
+  <li>הסיכוי לקבל 5 או 10 עד הריבר: <bdi dir="ltr">31.5%</bdi>.</li>
+  <li>הסיכוי המדויק לנצח אם ליריב יש <bdi dir="ltr">K♣ K♥</bdi>: <bdi dir="ltr">34.2%</bdi>, כי אפשר לנצח גם עם שני זוגות או שלישייה.</li>
+</ul>
+<p><bdi dir="ltr">34.2%</bdi> גבוה מ־<bdi dir="ltr">25%</bdi>, ולכן משווים. ההשוואה מרוויחה בממוצע <bdi dir="ltr">0.342 × 200 − 50 ≈ 18</bdi> צ׳יפים.</p>
+
+<h3>3. הימור בריבר כשאפשר לנצח רק בלוף</h3>
+<p>בקופה 90, והיריב מהמר 60. אין עוד קלפים בדרך, ולכן האאוטים כבר לא רלוונטיים.</p>
+<ul>
+  <li>המחיר: <bdi dir="ltr">60 ÷ 210 = 28.6%</bdi>.</li>
+</ul>
+<p>משווים רק אם לדעתך היריב מבלף ביותר מ־<bdi dir="ltr">28.6%</bdi> מהפעמים.</p>
+
+<h2>טעויות נפוצות</h2>
+<ul>
+  <li><b>שוכחים את ההשוואה שלך.</b> כשבקופה 80 וההימור 40, המחיר הוא <bdi dir="ltr">40 ÷ 160</bdi> ולא <bdi dir="ltr">40 ÷ 120</bdi>.</li>
+  <li><b>סופרים אאוטים שלא מנצחים.</b> קלף שמשלים לך סטרייט יכול לתת ליריב פלאש.</li>
+  <li><b>מבלבלים בין יחס לאחוז.</b> יחס של 3 ל־1 הוא <bdi dir="ltr">25%</bdi> ולא <bdi dir="ltr">33%</bdi>: <bdi dir="ltr">1 ÷ (3 + 1)</bdi>.</li>
+</ul>
+
+<div class="cta">
+  <h2>בדיקת היד שלך</h2>
+  <p>PokerAdvisor מחשבת יחד את הסיכוי לנצח ואת ה־Pot Odds, מול עד 8 יריבים. חינם ובלי הרשמה.</p>
+  <a class="btn" href="/app/?lang=he">פתיחת המחשבון</a>
+  <a href="/he/">על האפליקציה</a>
+</div>
+
+<p class="disclaimer">PokerAdvisor היא כלי לימוד. אין להשתמש בה בזמן משחק בכסף אמיתי.</p>
+</main>
+
+<footer><p><a href="https://github.com/DanielE-1944/PokerAdvisor">קוד המקור ב־GitHub</a> · © 2026</p></footer>
+</div>
+<script>
+(function () {
+  var pot = document.getElementById('pot'), bet = document.getElementById('bet'), res = document.getElementById('res');
+  function show() {
+    var a = parseFloat(pot.value), b = parseFloat(bet.value);
+    if (!(a > 0 && b > 0)) { res.textContent = 'יש להזין קופה והימור גדולים מאפס.'; return; }
+    var p = String(Math.round(1000 * b / (a + 2 * b)) / 10);
+    res.innerHTML = 'כדי להשוות צריך לנצח לפחות ב־<b><bdi dir="ltr">'+p+'%</bdi></b> מהפעמים.';
+  }
+  pot.addEventListener('input', show); bet.addEventListener('input', show); show();
+})();
+</script>
+</body>
+</html>
